@@ -1,11 +1,8 @@
 import type { Metadata } from "next";
-import { Montserrat } from "next/font/google";
 import PlausibleProvider from "next-plausible";
 import "./globals.css";
 import Image from "next/image";
 import bgImage from "../public/new-bg.png";
-
-const montserrat = Montserrat({ subsets: ["latin"] });
 
 let title = "Llama Tutor – AI Personal Tutor";
 let description = "Learn faster with our open source AI personal tutor";
@@ -49,7 +46,7 @@ export default function RootLayout({
       </head>
 
       <body
-        className={`${montserrat.className} flex h-full flex-col justify-between text-gray-700 antialiased`}
+        className="flex h-full flex-col justify-between font-sans text-gray-700 antialiased"
       >
         <Image
           src={bgImage}
